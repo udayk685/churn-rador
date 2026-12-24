@@ -1,0 +1,6 @@
+streamlit>=1.50
+xgboost>=2.1
+pandas>=2.2
+numpy>=1.26
+scikit-learn>=1.5
+anthropic>=0.70  # optional: only for AI-written emails
